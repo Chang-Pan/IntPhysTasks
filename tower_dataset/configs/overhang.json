@@ -1,0 +1,20 @@
+{
+  "sampler": "overhang",
+  "seed": 42,
+  "output_root": "outputs",
+  "dataset_name": "overhang",
+  "block_counts": [1, 2, 3, 4, 5, 6],
+  "scenes_per_count": 40,
+  "max_attempts": 10000,
+  "sampling": {
+    "sizes": [[0.5, 1.0, 1.5]],
+    "type_weights": [1],
+    "layer_height": 1.5,
+    "layer_bias": 0.0,
+    "position_u": {"type": "uniform", "low": 0, "high": 1},
+    "placement_attempts": 200
+  },
+  "physics": {"timestep": 0.0005, "mass": 1.0, "friction": 0.5},
+  "export": {"duration": 6.0, "fps": 1000, "aligned_fps": 25},
+  "labels": {"allow": ["stable", "unstable"], "position_threshold": 0.01, "rotation_threshold_deg": 3.0}
+}

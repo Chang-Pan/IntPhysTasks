@@ -1,0 +1,20 @@
+{
+  "sampler": "stack",
+  "seed": 42,
+  "output_root": "outputs",
+  "dataset_name": "stack",
+  "block_counts": [1, 2, 3],
+  "scenes_per_count": 40,
+  "max_attempts": 10000,
+  "sampling": {
+    "size": [0.5, 1.0, 1.5],
+    "base_x": {"type": "uniform", "low": -1, "high": 1},
+    "base_y": {"type": "uniform", "low": -1, "high": 1},
+    "offset_x": {"type": "uniform", "low": -0.35, "high": 0.35},
+    "offset_y": {"type": "uniform", "low": -0.35, "high": 0.35},
+    "yaw": {"type": "uniform", "low": 0, "high": 6.283185307179586}
+  },
+  "physics": {"timestep": 0.0005, "mass": 1.0, "friction": 0.5},
+  "export": {"duration": 6.0, "fps": 1000, "aligned_fps": 25},
+  "labels": {"allow": ["stable", "unstable"], "position_threshold": 0.01, "rotation_threshold_deg": 3.0}
+}
